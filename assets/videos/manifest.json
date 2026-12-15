@@ -1,0 +1,64 @@
+{
+  "playback": "Preserves the stored video timeline. Encoded frame rate is not a measured wall-clock control rate.",
+  "sources": [
+    {
+      "path": "benchmark_basket_v2/ACT/C0/C0_ACT_03/videos/observation.images.front/chunk-000/file-000.mp4",
+      "sha256": "b8fcb0b0a67312b1ab083af20d173a4a93e65a799a9d6226439560fba79e1965"
+    },
+    {
+      "path": "benchmark_basket_v2/ACT/C0/C0_ACT_03/videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "sha256": "fcc27bc3877d2d6fe334f3369d8fb3d907d5531d57efc78c5ae89fc6decdab22"
+    },
+    {
+      "path": "benchmark_basket_v2/ACT/C4/C4_ACT_03/videos/observation.images.front/chunk-000/file-000.mp4",
+      "sha256": "9fa9ac3c4b92eb1d8e6e7ce2d23dcdcf129bf0e970e5c6d55d70e770a2a73585"
+    },
+    {
+      "path": "dp_optimization/dp_80k_C0_20261215_093742/videos/observation.images.front/chunk-000/file-000.mp4",
+      "sha256": "ffc25ce95ed07f71ef8e02e869bd06f10b8a94372dcb71010e5fbff472182c63"
+    }
+  ],
+  "clips": [
+    {
+      "file": "act_nominal.mp4",
+      "trial_id": "C0_ACT_03",
+      "source_start_s": 0,
+      "source_end_s": 11,
+      "views": [
+        "front",
+        "wrist"
+      ],
+      "result": "task_success",
+      "edit": "Two recorded views side by side; labels; no speed change."
+    },
+    {
+      "file": "act_autonomous_retry.mp4",
+      "trial_id": "C4_ACT_03",
+      "source_start_s": 0,
+      "source_end_s": 37.333333333333336,
+      "views": [
+        "front"
+      ],
+      "result": "task_success_after_autonomous_retries",
+      "edit": "Complete front recording with label; no speed change."
+    },
+    {
+      "file": "dp_task_initiation.mp4",
+      "run_id": "dp_80k_C0_20261215_093742",
+      "source_start_s": 0,
+      "source_end_s": 26.266666666666666,
+      "views": [
+        "front"
+      ],
+      "result": "qualitative_task_initiation_difficulty",
+      "edit": "Complete front recording with label; no speed change."
+    }
+  ],
+  "preview": {
+    "file": "act_nominal.gif",
+    "from": "act_nominal.mp4",
+    "fps": 8,
+    "width": 720,
+    "speed_change": false
+  }
+}

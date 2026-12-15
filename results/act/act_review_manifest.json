@@ -1,0 +1,43 @@
+{
+  "reviewed_on": "2026-12-15",
+  "source_workbook": "ACT_50_Trials_Result_Form.xlsx",
+  "source_sha256": "587e6a0bf83c50fab05f851efa3b4658f7ff05a94cd5e51733e7d0a1570c5666",
+  "source_sheet": "ACT结果填写",
+  "source_range": "A1:N51",
+  "confirmations": {
+    "all_50_runs_normal": true,
+    "intervention": "Owner confirmed normal autonomous runs in response to the validity/intervention question.",
+    "time_basis": "Real runtime confirmed by owner; stopwatch/log method not specified.",
+    "C4_ACT_03": "Object reorientation resulted from robot contact, not human assistance. Retained as a success under the initial-pose task protocol."
+  },
+  "labels": {
+    "binary_mapping": "1/yes = success, 0/no = failure",
+    "validity": "All 50 recorded formal trials included following owner confirmation.",
+    "success_window": "Task success within the prescribed 40-second window; autonomous retries within the same rollout are allowed."
+  },
+  "missing_data": {
+    "elapsed_time_missing_for_failures": 16,
+    "completion_time_for_failures": "Not applicable; kept blank.",
+    "completion_endpoint": "Whether the reported completion time includes the final two-second confirmation remains unverified.",
+    "timing_chart": "Not generated until the completion endpoint is clarified.",
+    "experiment_dates": "Not populated in the worksheet; not inferred."
+  },
+  "failure_coding": {
+    "grasp": 9,
+    "approach_alignment": 4,
+    "unknown": 3,
+    "unknown_reason": "Three notes describe an initial failed grasp followed by displacement and repeated misalignment; no single primary category was forced."
+  },
+  "statistics": {
+    "confidence_interval": "Wilson score, two-sided 95%, z = 1.959963984540054",
+    "baseline_minus_perturbed_pp": 40,
+    "trial_counts": "Counts refer to the 50 recorded formal trials in the submitted sheet, not every historical setup or aborted attempt."
+  },
+  "limitations": [
+    "Owner-scored outcomes; no new frame-by-frame video adjudication in this step.",
+    "One trained checkpoint and ten repeated trials per condition. Wilson intervals do not account for variation across training runs, sessions, or correlated trials.",
+    "Pose conditions describe initial object pose, not the pose at the eventual successful grasp.",
+    "Training pose support has not been measured; perturbed poses are not claimed to be strictly out of distribution.",
+    "DP does not have a completed matched 50-trial benchmark."
+  ]
+}

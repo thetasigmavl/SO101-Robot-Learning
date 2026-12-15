@@ -1,0 +1,71 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "versions": {
+    "lerobot": "0.4.4",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "diffusers": "0.35.2",
+    "av": "15.1.0"
+  },
+  "lerobot_git_commit": "0f392484458cb5ebca0310c0c4c47390a31c80ed",
+  "model": "local-checkpoints/ddpm_100",
+  "dataset": "data/so101_pick_basket_v2_retry1",
+  "input_sha256": "b40f411734d6a71fa3722cba0e04760db87fb8e19eaccb2154331057d211af95",
+  "episodes": [
+    0,
+    6,
+    25
+  ],
+  "frames_per_episode_limit": 0,
+  "frames_tested": 1241,
+  "seed": 1000,
+  "scheduler": "DDPM",
+  "inference_steps": 100,
+  "action_steps": 8,
+  "n_obs_steps": 2,
+  "horizon": 16,
+  "model_mae": 2.399471853548281,
+  "hold_mae": 2.1584982250141955,
+  "pred_state_mae": 2.5839179787867868,
+  "model_mae_by_joint": [
+    1.430285068089255,
+    3.288447910137805,
+    3.967943551797813,
+    1.6909128783884595,
+    1.0836591262889668,
+    2.935582586587388
+  ],
+  "hold_mae_by_joint": [
+    1.2070750206901026,
+    3.0120758867006834,
+    4.268241861449385,
+    1.5196821533990041,
+    0.6134325883394043,
+    2.3304818395065934
+  ],
+  "replan_ms_mean": 1526.2341405961547,
+  "replan_ms_median": 1484.687399999757,
+  "replan_ms_p95": 1678.2130885001152,
+  "replan_count": 156,
+  "peak_allocated_vram_gib": 1.1890230178833008,
+  "peak_reserved_vram_gib": 1.259765625,
+  "per_episode": {
+    "0": {
+      "model_mae": 2.3080088711554003,
+      "hold_mae": 1.8587694371900252,
+      "pred_state_mae": 2.5817821556522
+    },
+    "6": {
+      "model_mae": 2.4824630788774513,
+      "hold_mae": 2.261072871636371,
+      "pred_state_mae": 2.4221782908983984
+    },
+    "25": {
+      "model_mae": 2.425507576437667,
+      "hold_mae": 2.4167394345859066,
+      "pred_state_mae": 2.7516135771293193
+    }
+  },
+  "scope": "Teacher-forced replay of training demonstrations, not a closed-loop rollout or generalization benchmark.",
+  "timing_scope": "Synchronized select_action wall time; replan calls only, after one warmup. Excludes video decode, preprocessing, postprocessing and robot I/O."
+}

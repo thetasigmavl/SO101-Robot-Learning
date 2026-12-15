@@ -1,0 +1,47 @@
+{
+  "original_20k": {
+    "source_stem": "dp_offline_original_20k",
+    "csv_sha256": "fdaf5caa72e8abd6db4cb219ee58a5dc7a2098c7ab8c0f658d56c238fe2d3915",
+    "json_source_sha256": "40573ca152ad626e58697cc09e593a89c6729ce57f4eb8e0bf2d4932ba2fb369",
+    "export_changes": [
+      "model path",
+      "dataset path"
+    ]
+  },
+  "retrained_80k": {
+    "source_stem": "dp_offline_full_10",
+    "csv_sha256": "c3b318f044117b527e513957a28259800aa3fa525ab277460036932e7b535339",
+    "json_source_sha256": "9ae5fcad625fecd16c1234ff014cdc0d3c9eef44b1d19198aa8d9e4a896a38d4",
+    "export_changes": [
+      "model path",
+      "dataset path"
+    ]
+  },
+  "ddpm_100": {
+    "source_stem": "dp_offline_full_100",
+    "csv_sha256": "6172e3b341bab07bc50fd6d97a58f9a55cc10736cc1dc947afe27da03fac1837",
+    "json_source_sha256": "1080f00e41181d9a2ba447ec22d3f2cbc148f5d18c55a5d2ae700a9372cc3a0e",
+    "export_changes": [
+      "model path",
+      "dataset path"
+    ]
+  },
+  "horizon_32": {
+    "source_stem": "dp_offline_h32",
+    "csv_sha256": "46d0209632b9ef2ca7e0f9bea4e3d09fb17f40d8bb1081652e62302132477297",
+    "json_source_sha256": "8a58b1f110bb3dd5a48233cda4941801e23ab231d010a496f71398c2f11f6e17",
+    "export_changes": [
+      "model path",
+      "dataset path"
+    ]
+  },
+  "horizon_64": {
+    "source_stem": "dp_offline_h64",
+    "csv_sha256": "e4f1ebd2e24694a316ac189820c731e8e9ae471274ae76c12a8f1c2727ed5a3f",
+    "json_source_sha256": "a07e566353a2d11bb500b9a5eea028d7e3981b4e22142d1bf6522a092853d63f",
+    "export_changes": [
+      "model path",
+      "dataset path"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+data/
+checkpoints/
+local-checkpoints/
+runs/
+*.safetensors
+*.pt
+*.pth
+*.parquet
+*.log
+*.run.json
+.DS_Store
