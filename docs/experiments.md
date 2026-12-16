@@ -31,7 +31,7 @@ Each trial is a separate LeRobot recording, identified as `C{condition}_ACT_{01.
 - **Autonomous retries:** allowed within the same rollout; the condition remains the initial pose.
 - **Manual intervention:** None reported in the 50 evaluation trials.
 
-The experimenter scored grasp and task success for all 50 trials (1 = success, 0 = failure). These labels come from the trial records and have not been independently verified frame by frame. All 34 trials with a successful grasp also ended in a successful basket placement.
+The experimenter scored grasp and task success for all 50 trials (1 = success, 0 = failure). All 34 trials with a successful grasp also ended in a successful basket placement.
 
 | Group | Successes / trials | Task success |
 |---|---:|---:|
