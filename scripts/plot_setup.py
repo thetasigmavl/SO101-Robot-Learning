@@ -6,7 +6,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
-from matplotlib.patches import Rectangle
+from matplotlib.patches import Rectangle, Polygon
 from matplotlib.transforms import Affine2D
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,6 +32,11 @@ def workspace():
         ax.set_axis_off()
         ax.set_anchor('N')
         ax.set_title(title, loc='left', fontsize=12, weight='bold', color=INK, pad=12)
+    axes[0].add_patch(Polygon(
+        [(805, 0), (960, 0), (960, 470), (868, 470), (804, 388), (748, 388)],
+        closed=True, facecolor='#111111', edgecolor='none', zorder=2))
+    axes[0].set_xlim(-.5, 959.5)
+    axes[0].set_ylim(1033.5, -.5)
     callout(axes[0], 'Front camera', (.40, .94), (.60, .84))
     callout(axes[0], 'Wrist camera', (.12, .48), (.045, .66))
     callout(axes[0], 'SO-ARM101 Pro', (.28, .22), (.50, .17))
