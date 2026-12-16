@@ -31,7 +31,7 @@ Hold MAE   = mean(|recorded state − demonstration action|)
 
 The hold-state baseline issues the current recorded position as its target. MAE is expressed in the dataset's motor units. Slow or idle segments can make this baseline strong; action error alone does not measure task completion.
 
-All five diagnostic CSVs contain matching `(episode, frame, index)` keys, states, and demonstration actions. Their reports share the raw-observation SHA-256 fingerprint `b40f411734d6a71fa3722cba0e04760db87fb8e19eaccb2154331057d211af95`. [`analyze.py`](../scripts/analyze.py) checks these matches and recomputes the reported metrics.
+All five runs used the same 1,241 demonstration frames. [The analysis script](../scripts/analyze.py) compares episode and frame IDs, dataset indices, recorded states, and expert actions across the five CSV files. It also checks that the input hashes in the five run reports match.
 
 ## Accuracy and denoising steps
 

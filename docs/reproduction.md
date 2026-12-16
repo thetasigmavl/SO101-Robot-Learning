@@ -10,7 +10,7 @@ python scripts/analyze.py --check-only
 python scripts/analyze.py
 ```
 
-The script validates ACT counts and confidence intervals, matches the five DP input sequences, recomputes action errors and replan latency, and generates three figures in PNG and SVG. No dataset download, GPU, or robot is needed.
+The script checks ACT success counts, computes Wilson intervals, compares the five DP input sequences, and recalculates action errors and replan latency. It generates three figures in PNG and SVG from the included files. No dataset download, GPU, or robot is required.
 
 ## LeRobot environment
 
@@ -35,7 +35,7 @@ python -m pip install -e '../lerobot-experiment[feetech]' \
   diffusers==0.35.2 av==15.1.0
 ```
 
-The 80K retraining was performed on an RTX 4090 with source commit `8fff0fde7c79f23a93d845d1a50e985de01f8b8a`, as recorded in the experiment handoff. Use that source version in a separate environment for the native 80K training configuration. The exact original 20K training commits were not retained; their saved configurations are included. These source records are in [`provenance.json`](../configs/provenance.json).
+The 80K training notes list an RTX 4090 and LeRobot commit `8fff0fde7c79f23a93d845d1a50e985de01f8b8a`. See the [version records](../configs/provenance.json) for the training and inference commits. Use that commit in a separate environment for the 80K configuration. The original 20K configurations are available, but their exact training commits are unknown.
 
 ## Dataset and checkpoint layout
 
@@ -57,7 +57,7 @@ The training data and model tensors are local inputs. The repository includes me
   policy_postprocessor_step_0_unnormalizer_processor.safetensors
 ```
 
-Use the complete checkpoint, including normalization state. The JSON files under `configs/` describe the models and processors; they are not standalone deployable checkpoints. Dataset and output paths in exported training configurations are portable replacements; all changes and original file hashes are listed in the provenance manifest.
+For deployment, provide the model weights and normalization state alongside the exported JSON files. The training configurations use portable dataset and output paths. The [configuration manifest](../configs/provenance.json) lists these path changes.
 
 ## Training
 

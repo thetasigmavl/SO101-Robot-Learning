@@ -5,12 +5,10 @@
       "checkpoint_step": 20000,
       "files": {
         "config.json": {
-          "source_sha256": "75cbbd8cb6a3abe6df440c1256fdaf0d5c5002f989b1a866a2fadaf4f7434876",
           "export_sha256": "f5a4e46f3b8424ff37128c2c47d37926dd41d594e0c9ae681f55ac7cc93e8619",
           "path_replacements": {}
         },
         "train_config.json": {
-          "source_sha256": "870a025638b83cb2418180c6f92743b5aa68a4b4cdd31fc754ba35fdeda52496",
           "export_sha256": "3cd0de048ae1b6545752731cafd54e9bf896ea84ed92d331b76f7828ac7e7cae",
           "path_replacements": {
             "dataset.root": "data/so101_pick_basket_v2_retry1",
@@ -18,12 +16,10 @@
           }
         },
         "policy_preprocessor.json": {
-          "source_sha256": "8ccbca171fe05564cf6cc9691c22783d2a228743596ecd8be9df09e04d724fbc",
           "export_sha256": "406c2fd07364c844d926b92c1da932213f79c6ae45f21acebd86f318d8fdcbb0",
           "path_replacements": {}
         },
         "policy_postprocessor.json": {
-          "source_sha256": "648b415125a183dfd6cbc47c1dc04ab3f2d912654ef22a12ca5e8b93d7d85cdd",
           "export_sha256": "d4afd063a6f460b7195c9b2501fdb99503dcb6e8e74438e4eaaff04f32631af3",
           "path_replacements": {}
         }
@@ -33,12 +29,10 @@
       "checkpoint_step": 20000,
       "files": {
         "config.json": {
-          "source_sha256": "94620f2be3c2cf4ac5f88a39ed035529201ab8c52aadbce654a1f50f2b6a308a",
           "export_sha256": "38717d6f2fa73585c2711058387b21e9d3143d664b01518bf5930aa8649fdfc9",
           "path_replacements": {}
         },
         "train_config.json": {
-          "source_sha256": "c5c862c96538f41f2151f8f05edb6a56e1f9240cefeed120a95b2314f8fcc074",
           "export_sha256": "d14b8d5558bb427891535e83527b5690097b42f9c62635d757de5db1a3b90b4f",
           "path_replacements": {
             "dataset.root": "data/so101_pick_basket_v2_retry1",
@@ -46,12 +40,10 @@
           }
         },
         "policy_preprocessor.json": {
-          "source_sha256": "d75391f5dae448bdccc9410678a5c95afd62cf173bd231cfb4c59d7ea7317de0",
           "export_sha256": "a4d692db0d6a76bf601db1be9b80440461157ff99b44267addf48c632fe4074d",
           "path_replacements": {}
         },
         "policy_postprocessor.json": {
-          "source_sha256": "ff4666f11949008cb7722e8969ab913f652e6dccc6c06eab40006a464edd276f",
           "export_sha256": "50105f3ffad859c3349a9261cf220ba0a39b28927e41b10e0d3fa49bd01f8b92",
           "path_replacements": {}
         }
@@ -61,12 +53,10 @@
       "checkpoint_step": 80000,
       "files": {
         "config.json": {
-          "source_sha256": "a2804128f1725b98a670301365fb6ac0e27b0d2c98b61d60371be90b3b5bcdf4",
           "export_sha256": "1a91b1fd5cbb2ba88000c14ad3249b47f8aa3ce77813134a657ce7b4ebb4181e",
           "path_replacements": {}
         },
         "train_config.json": {
-          "source_sha256": "1ca3fbe2a0139ae49597ff984a14ddbe771f2de5c2b323ec51e032da0278442f",
           "export_sha256": "7870792269824694a59c2e5a402a912f7a2182a19b0f59cd715ac4b6a521da42",
           "path_replacements": {
             "dataset.root": "data/so101_pick_basket_v2_retry1",
@@ -74,12 +64,10 @@
           }
         },
         "policy_preprocessor.json": {
-          "source_sha256": "d75391f5dae448bdccc9410678a5c95afd62cf173bd231cfb4c59d7ea7317de0",
           "export_sha256": "a4d692db0d6a76bf601db1be9b80440461157ff99b44267addf48c632fe4074d",
           "path_replacements": {}
         },
         "policy_postprocessor.json": {
-          "source_sha256": "ff4666f11949008cb7722e8969ab913f652e6dccc6c06eab40006a464edd276f",
           "export_sha256": "50105f3ffad859c3349a9261cf220ba0a39b28927e41b10e0d3fa49bd01f8b92",
           "path_replacements": {}
         }
@@ -88,7 +76,8 @@
   },
   "source_versions": {
     "local_inference_commit": "0f392484458cb5ebca0310c0c4c47390a31c80ed",
-    "retraining_commit_reported_in_experiment_handoff": "8fff0fde7c79f23a93d845d1a50e985de01f8b8a",
+    "dp_80k_training_commit": "8fff0fde7c79f23a93d845d1a50e985de01f8b8a",
+    "dp_80k_training_commit_source": "training_notes",
     "original_training_commit": null
   }
 }

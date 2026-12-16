@@ -14,7 +14,7 @@ Dual-camera imitation learning on the **SO-ARM101 Pro**, from teleoperated demon
 
 </div>
 
-This project studies a tabletop pick-and-place task: grasp a small box and place it in a basket. ACT and Diffusion Policy are trained through [LeRobot](https://github.com/huggingface/lerobot) on the same demonstration dataset. The repository brings together the robot workflow, checkpoint-derived configurations, real-world ACT results, and a detailed investigation of Diffusion Policy's task-initiation behavior.
+We trained ACT and Diffusion Policy with [LeRobot](https://github.com/huggingface/lerobot) on 50 demonstrations of a robot picking up a small box and placing it in a basket. We tested how the box's starting pose affected ACT's success rate and investigated why the retrained Diffusion Policy struggled to initiate the task.
 
 ## Real-world demonstrations
 
@@ -23,7 +23,7 @@ This project studies a tabletop pick-and-place task: grasp a small box and place
 | [![ACT nominal](assets/videos/act_nominal.jpg)](assets/videos/act_nominal.mp4) | [![ACT retries](assets/videos/act_autonomous_retry.jpg)](assets/videos/act_autonomous_retry.mp4) | [![DP initiation](assets/videos/dp_task_initiation.jpg)](assets/videos/dp_task_initiation.mp4) |
 | Front + wrist, `C0_ACT_03` | Initial 90° rotation, `C4_ACT_03` | Retrained 80K checkpoint |
 
-Click a preview to open the MP4. In the retry example, robot contact changes the box orientation before a successful grasp. Clips retain the recording timeline; their playback duration is separate from measured task completion time.
+Click a preview to watch the rollout. In `C4_ACT_03`, contact with the gripper changed the box's orientation before a later grasp succeeded.
 
 ## ACT: object-pose evaluation
 
@@ -56,7 +56,7 @@ Retraining reduced teacher-forced action MAE from **4.667 to 2.080** on three re
 | Retrained 80K · H32 / A24 / DDPM10 | 3.734 | 183.1 ms |
 | Retrained 80K · H64 / A32 / DDPM10 | 5.269 | 161.1 ms |
 
-H = inference horizon; A = action chunk. All DP checkpoints were trained with H16. Results use the same 1,241 frames from training episodes 0, 6, and 25 on an RTX 5070 Ti Laptop GPU. MAE is in recorded motor units; the hold-state baseline is **2.1585**. These are offline diagnostics, separate from the ACT task-success benchmark.
+H denotes the inference horizon and A the action chunk length. Both DP checkpoints were trained with H16. We evaluated all five settings offline on the same 1,241 frames from training episodes 0, 6, and 25 using an RTX 5070 Ti Laptop GPU. The hold-state baseline had an MAE of **2.1585** motor units. We report real-world success rates for ACT only.
 
 ![Diffusion Policy diagnostics](assets/figures/diffusion_diagnostics.png)
 
@@ -75,7 +75,7 @@ H = inference horizon; A = action chunk. All DP checkpoints were trained with H1
 | Retrained DP | 80K updates, batch 4, H16 / A8, full images |
 | Software | LeRobot; saved configurations and source-version records included |
 
-The complete training configurations are exported from the actual checkpoints in [`configs/`](configs/). See [Reproduction](docs/reproduction.md) for the environment, local dataset/checkpoint layout, camera mapping, and deployment commands.
+We exported the [training configurations](configs/) from the checkpoints. See [Reproduction](docs/reproduction.md) for the environment, dataset and checkpoint layout, camera mapping, and deployment commands.
 
 ```bash
 # Regenerate figures and verify the recorded results (no robot required).
