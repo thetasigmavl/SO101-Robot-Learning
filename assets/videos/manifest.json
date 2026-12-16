@@ -12,6 +12,9 @@
     },
     {
       "path": "dp_optimization/dp_80k_C0_20261215_093742/videos/observation.images.front/chunk-000/file-000.mp4"
+    },
+    {
+      "path": "141186140663b20766213cd65f1dfde3.mp4"
     }
   ],
   "clips": [
@@ -49,6 +52,18 @@
       "result": "qualitative_task_initiation_difficulty",
       "edit": "Complete front recording with label; no speed change.",
       "closing_segment": "At about 24 s of playback, a person reaches in and touches the arm, then moves the box."
+    },
+    {
+      "file": "act_overhead.mp4",
+      "policy": "ACT",
+      "source_file": "141186140663b20766213cd65f1dfde3.mp4",
+      "source_start_s": 0,
+      "source_end_s": 26.665,
+      "views": [
+        "external_overhead"
+      ],
+      "content": "Two pick-and-place cycles with a manual object reset between cycles.",
+      "edit": "Crop [x=0, y=40, width=720, height=1000]; rotate 90 degrees clockwise; resize to 960 px wide; remove audio."
     }
   ],
   "preview": {

@@ -18,10 +18,13 @@ We trained ACT and Diffusion Policy with [LeRobot](https://github.com/huggingfac
 
 ## Real-world demonstrations
 
-| ACT: nominal pick and place | ACT: autonomous retries | DP: task-initiation difficulty |
-|:---:|:---:|:---:|
-| [![ACT nominal](assets/videos/act_nominal.jpg)](assets/videos/act_nominal.mp4) | [![ACT retries](assets/videos/act_autonomous_retry.jpg)](assets/videos/act_autonomous_retry.mp4) | [![DP initiation](assets/videos/dp_task_initiation.jpg)](assets/videos/dp_task_initiation.mp4) |
-| Front + wrist, `C0_ACT_03` | Initial 90° rotation, `C4_ACT_03` | Retrained 80K checkpoint |
+| ACT: front + wrist | ACT: overhead |
+|:---:|:---:|
+| [![ACT nominal](assets/videos/act_nominal.jpg)](assets/videos/act_nominal.mp4) | [![ACT overhead](assets/videos/act_overhead.jpg)](assets/videos/act_overhead.mp4) |
+| Nominal pick and place, `C0_ACT_03` | Two pick-and-place cycles |
+| **ACT: autonomous retries** | **DP: task-initiation difficulty** |
+| [![ACT retries](assets/videos/act_autonomous_retry.jpg)](assets/videos/act_autonomous_retry.mp4) | [![DP initiation](assets/videos/dp_task_initiation.jpg)](assets/videos/dp_task_initiation.mp4) |
+| Initial 90° rotation, `C4_ACT_03` | Retrained 80K checkpoint |
 
 Click a preview to watch the rollout. In `C4_ACT_03`, contact with the gripper changed the box's orientation before a later grasp succeeded.
 
@@ -64,6 +67,10 @@ H denotes the inference horizon and A the action chunk length. Both DP checkpoin
 
 ## Setup and training
 
+![Experimental setup: robot, front and wrist cameras, object, and target basket](assets/setup/experimental_setup.png)
+
+The front camera observes the workspace; the wrist camera follows the gripper. The box starts beside the fixed target basket. [Initial-pose conditions](docs/experiments.md#conditions).
+
 | Component | Configuration |
 |---|---|
 | Robot | SO-ARM101 Pro leader–follower setup |
@@ -105,6 +112,7 @@ docs/             Experimental protocol, reproduction, and DP analysis
 - Complete a matched ACT–DP generalization benchmark once DP task initiation is reliable.
 - Evaluate multiple training seeds and interleave policy trials across sessions.
 - Measure wall-clock control timing and test initial-state alignment and idle-action handling.
+- Map the starting poses in the 50 training demonstrations and compare their coverage with C0–C4.
 - Extend beyond initial object pose to lighting, backgrounds, and additional objects.
 
 ## References

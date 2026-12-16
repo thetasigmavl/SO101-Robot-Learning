@@ -12,6 +12,12 @@ python scripts/analyze.py
 
 The script checks ACT success counts, computes Wilson intervals, compares the five DP input sequences, and recalculates action errors and replan latency. It generates three figures in PNG and SVG from the included files. No dataset download, GPU, or robot is required.
 
+The workspace overview and pose diagram use the cropped photographs in `assets/setup/` and the conditions in `configs/benchmark.json`:
+
+```bash
+python scripts/plot_setup.py
+```
+
 ## LeRobot environment
 
 The recorded local deployment and DP analysis used Ubuntu, Python 3.10, and the following packages:

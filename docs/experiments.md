@@ -2,11 +2,15 @@
 
 ## Task and setup
 
+![Robot and camera layout](../assets/setup/experimental_setup.png)
+
 The follower arm picks up a small box from the table and places it in a fixed basket. Demonstrations were collected with a leader arm. A front camera observes the workspace, and a wrist camera observes the gripper–object interaction. Both streams are captured at 640 × 480 with a nominal 30 Hz rate.
 
 The training dataset, `so101_pick_basket_v2_retry1`, contains 50 episodes and 18,673 frames. Its metadata is preserved in [`dataset_info.json`](../configs/dataset_info.json). The ACT evaluation uses the 20,000-update checkpoint, an action chunk of 100, and no temporal ensembling.
 
 ## Conditions
+
+![C0–C4 initial object positions and orientations](../assets/setup/object_pose_conditions.svg)
 
 | ID | Horizontal displacement | Clockwise rotation | Trials |
 |---|---:|---:|---:|
